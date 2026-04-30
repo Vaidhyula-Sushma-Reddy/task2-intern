@@ -1,0 +1,81 @@
+Build a complete Employee Management System web application with a modern UI and clean CSS styling.
+
+🔹 Project Requirements:
+Create a full-stack web application that allows administrators to manage employee records with proper authentication and validation.
+
+🔹 Features to Include:
+
+1. 🔐 Authentication System:
+- Login and Registration pages
+- Validate username/email and password
+- Show error messages on same page (in red color)
+- After successful login, redirect to dashboard
+- Logout functionality
+
+2. 📊 Dashboard:
+- Display welcome message
+- Show total employees count
+- Navigation menu (Dashboard, Add Employee, View Employees, Logout)
+
+3. 👨‍💼 Employee CRUD Operations:
+- Add Employee (Name, Email, Phone, Role, Salary)
+- View Employees (table format)
+- Update Employee details
+- Delete Employee with confirmation
+
+4. ✅ Form Validation:
+- Required field validation
+- Email format validation
+- Phone number validation
+- Show inline error messages
+
+5. 🎨 UI / CSS Design:
+- Use modern gradient background (purple-blue theme like in image)
+- Centered card layout for forms
+- Smooth hover effects on buttons
+- Rounded corners and shadows
+- Responsive design (mobile-friendly)
+- Sidebar or top navbar for navigation
+
+6. 💡 Extra Features:
+- Success messages (green color)
+- Error messages (red color)
+- Search/filter employees
+- Confirm dialog before delete
+
+🔹 Pages Required:
+- Login Page
+- Register Page
+- Dashboard Page
+- Add Employee Page
+- Employee List Page (with edit/delete)
+
+🔹 Tech Stack (choose one):
+Option 1:
+- HTML, CSS, JavaScript (Frontend)
+- PHP (Backend)
+- MySQL (Database)
+
+Option 2:
+- React (Frontend)
+- Node.js + Express (Backend)
+- MongoDB (Database)
+
+🔹 CSS Requirements:
+- Use custom CSS (not only Bootstrap)
+- Use flexbox/grid layout
+- Add transitions and animations
+- Clean spacing and typography
+
+🔹 Output Format:
+- Provide complete project folder structure
+- Include all files (HTML, CSS, JS, backend, database)
+- Ensure code is clean and well commented
+- Ready-to-run project
+
+🔹 Bonus:
+- Add icons (Font Awesome)
+- Add loading spinner
+- Add attractive dashboard cards
+
+Goal: The project should look professional, like a real company dashboard, and be suitable for internship or college submission.
